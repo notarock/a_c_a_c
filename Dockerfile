@@ -13,7 +13,7 @@ ENV GOARCH=amd64
 
 RUN go build -o acac
 
-FROM alpine:3.24.4
+FROM alpine:3.25.1
 
 COPY --from=builder /app/acac /acac
 COPY --from=builder /etc/ssl/certs/ca-certificates.crt /etc/ssl/certs/ca-certificates.crt
